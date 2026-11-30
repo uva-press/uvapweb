@@ -5,7 +5,7 @@
 import { getCollection } from 'astro:content';
 import BookCard from './BookCard.astro';
 
-const books = await getCollection('books', (b) => (b.data as any).List === 'Fall 2026');
+const books = await getCollection('books', (b) => (b.data as any).List === 'Spring 2027');
 ---
 
 <section>
