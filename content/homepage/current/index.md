@@ -2,13 +2,12 @@
 templateKey: homepage
 title: Current
 top_banner:
-  - banner_id: "10230"
-    banner_title: " Lincoln’s March"
-    banner_author: Tom Shoop
-    banner_subtitle: The Daring Journey to a Fallen Richmond
-    banner_quote: A highly original and deeply interesting book about a pivotal
-      moment in American history.
-    banner_attr: James J. Broomall, University of Richmond
+  - banner_id: "10245"
+    banner_title: James Madison's World
+    banner_author: John T. Schlotterbeck
+    banner_subtitle: Society and Culture in Central Virginia, 1714 to 1900
+    banner_quote: A splendid piece of research and writing, elegantly constructed.
+    banner_attr: Daniel W. Crofts, The College of New Jersey
 related_book:
   - "5744"
   - "5617"
