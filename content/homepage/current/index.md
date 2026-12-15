@@ -2,12 +2,14 @@
 templateKey: homepage
 title: Current
 top_banner:
-  - banner_id: "10245"
-    banner_title: James Madison's World
-    banner_author: John T. Schlotterbeck
-    banner_subtitle: Society and Culture in Central Virginia, 1714 to 1900
-    banner_quote: A splendid piece of research and writing, elegantly constructed.
-    banner_attr: Daniel W. Crofts, The College of New Jersey
+  - banner_id: "10251"
+    banner_title: Christ, Church, and Country
+    banner_subtitle: Home Missions and the Religious Reconstruction of the United
+      States After the Civil War
+    banner_author: Gwion Wyn Jones
+    banner_quote: An exquisite gem of a book that significantly enriches our
+      understanding of post-Civil War America.
+    banner_attr: Richard Carwardine, Oxford University
 related_book:
   - "5744"
   - "5617"
@@ -23,11 +25,11 @@ featured_books:
   - "10228"
   - "10219"
   - "10232"
-  - "10217"
-  - "10209"
-  - "10179"
-  - "10206"
-  - "10164"
+  - "10237"
   - "10204"
-  - "10165"
+  - "10239"
+  - "10242"
+  - "10245"
+  - "10209"
+  - "10217"
 ---
