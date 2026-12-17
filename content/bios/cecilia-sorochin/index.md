@@ -2,9 +2,9 @@
 templateKey: bio
 title: Cecilia Sorochin
 staff_name: Cecilia Sorochin
-profile_photo: ""
+profile_photo: "c_sorochin.jpeg"
 name_slug: cecilia-sorochin
-job_title: Art Director and Assistant Production Manager
+job_title: Art Director and Senior Manager, Design & Production
 department:
   - EDP
 email: scs6ak​@​virginia.edu
