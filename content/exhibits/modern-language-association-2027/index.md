@@ -9,7 +9,6 @@ txtcolor: text-black
 featured_books:
   - "10206"
   - "10190"
-  - "10316"
   - "10200"
   - "10256"
   - "10207"
