@@ -2,14 +2,13 @@
 templateKey: homepage
 title: Current
 top_banner:
-  - banner_id: "10251"
-    banner_title: Christ, Church, and Country
-    banner_subtitle: Home Missions and the Religious Reconstruction of the United
-      States After the Civil War
-    banner_author: Gwion Wyn Jones
-    banner_quote: An exquisite gem of a book that significantly enriches our
-      understanding of post-Civil War America.
-    banner_attr: Richard Carwardine, Oxford University
+  - banner_id: "10230"
+    banner_title: Lincoln’s March
+    banner_author: Tom Shoop
+    banner_subtitle: The Daring Journey to a Fallen Richmond
+    banner_quote: A highly original and deeply interesting book about a pivotal
+      moment in American history.
+    banner_attr: James J. Broomall, University of Richmond
 related_book:
   - "5744"
   - "5617"
